@@ -15,7 +15,7 @@ If `file` is set to false, the setting may as well be removed as GUICommands wil
 
 The file needs to be in the **GUICommands** directory, right next to the `config.yml` file. Each menu has to be in its own file. If you have a menu that is not in its menu file, it will not be loaded.
 
-The menu file must follow the naming convention `menu_[menu-name].yml` where `[menu-name]` is the name of the menu under `menus:`. In the example above, the name of the file would be `menu_punish.yml`.
+The menu file must follow the naming convention `menu_[menu-name].yml` where `[menu-name]` is the name of the menu under `menus:`. In the example above, the name of the file would be `menu_Punish.yml`.
 
 ### Menu File
 The menu file follows the same configuration it would as if it was in the `config.yml` file. This includes `menus:` being the top node.
