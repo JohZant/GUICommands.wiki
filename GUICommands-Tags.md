@@ -69,3 +69,20 @@ menus:
           - '[message] Yeah. I think you might be a tad crazy.'
 ```
 ![[Message] Image](https://i.imgur.com/ixzEaug.png)
+
+# [refresh]
+The refresh tag will refresh the GUI items. This is useful for GUIs that use placeholders.
+
+```
+Items: #items in menu
+      refresh:
+        material: WOOL #material of item
+        data: 0 #data for material
+        amount: 1 #number of material to show
+        slot: 0 #numbered slot to add item to. 0 being the first slot on the first row
+        display_name: '&aRefresh' #What the display name of the item is in the GUI
+        lore:
+          - '&eRefresh GUI'
+        commands:
+          - '[refresh]'
+```
