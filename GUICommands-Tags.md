@@ -16,7 +16,7 @@ Items: #items in menu
           - '&2Duration: &7 3 Days'
         commands: #commands to run
           - '[console] sudo $arg1 c:Oh Poop! I got banned!'
-          - '[player] ban $arg1 3d Offensive Language'
+          - '[player] ban $arg1 3d Hacking like a d-bag'
 ```
 
 In the example above, the command `sudo $arg1 c:Oh Poop! I got banned!`, where `$arg1` is the player name, is run in console. After that command has been run, the player will run `ban $arg1 3d Offensive Language` which will remove the player from the server for 3 days, depending on which ban plugin is being used.
