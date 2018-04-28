@@ -2,15 +2,16 @@
 
 Here are some example menus that can be used on your server. 
 
+
 ## Punishment GUI
 ```
 menus:
   #test menu to show how it works
-  Punish: #Menu Name
+  punish: #Menu Name
     prefix: '&A[&BPunish&A] ' #Each menu can have it's own prefix so that you can camouflage the GUICommand as a different plugin
     permission: 'guicommands.menus.punish' #permission to be able to access menu. These are custom permissions.
     usage: 'punish $arg1' #used to determine the order of the arguments
-    rows: 2 #number of rows in GUI. Maximum is 6
+    rows: 3 #number of rows in GUI. Maximum is 6
     arguments:
       arg1:
         name: '[player]' #this field is used for users memory. The plugin doesn't really care what value is put in here
@@ -25,8 +26,8 @@ menus:
           - '&aTemporary Ban'
           - '&73 days'
         commands: #commands run by players. Use {player} as a placeholder for the player that is in the GUI. If you are using a command to BAN a player.... you probably should not use {player} in the command
-            - '[player] $arg1 3d Xray Hacking'
-            - '[close]'
+          - '[player] $arg1 3d Xray Hacking'
+          - '[close]'
       fly: #these can really be named anything.
         material: FEATHER #material of item
         data: 0 #data for material
@@ -37,8 +38,8 @@ menus:
           - '&aTemporary Ban'
           - '&77 days'
         commands: #commands run by players
-            - '[player] tempban $arg1 3d Fly Hacking'
-            - '[close]'
+          - '[player] tempban $arg1 3d Fly Hacking'
+          - '[close]'
       ka: #these can really be named anything.
         material: IRON_SWORD #material of item
         data: 0 #data for material
@@ -49,10 +50,10 @@ menus:
           - '&aTemporary Ban'
           - '&77 days'
         commands: #commands run by players
-            - '[player] tempban $arg1 3d PVP Related Offenses'
-            - '[close]'
+          - '[player] tempban $arg1 3d PVP Related Offenses'
+          - '[close]'
       exploit: #these can really be named anything.
-        material: ENDERCHEST #material of item
+        material: ENDER_CHEST #material of item
         data: 0 #data for material
         amount: 1
         slot: 3 #
@@ -61,8 +62,8 @@ menus:
           - '&aTemporary Ban'
           - '&714 days'
         commands: #commands run by players
-            - '[player] tempban $arg1 14d Exploiting'
-            - '[close]'
+          - '[player] tempban $arg1 14d Exploiting'
+          - '[close]'
       grief: #these can really be named anything.
         material: TNT #material of item
         data: 0 #data for material
@@ -73,32 +74,32 @@ menus:
           - '&aTemporary Ban'
           - '&71 day'
         commands:
-            - '[player] tempban $arg1 1d Griefing'
-            - '[close]'
+          - '[player] tempban $arg1 1d Griefing'
+          - '[close]'
       harass: #these can really be named anything.
-        material: WRITABLE_BOOK #material of item
-        data: 0 #data for material
+        material: BOOK_AND_QUILL #material of item
+        data: 0
         amount: 1
-        slot: 5 #
+        slot: 5
         display_name: '&5Harassment/Threats/Sexism'
         lore:
           - '&aTemporary Ban'
           - '&72 days'
         commands:
-            - '[player] tempban $arg1 1d Harassment/Threats/Sexism'
-            - '[close]'
+          - '[player] tempban $arg1 1d Harassment/Threats/Sexism'
+          - '[close]'
       staffids:
-        material: SKULL #material of item
-        data: 0 #data for material
+        material: SKULL_ITEM
+        data: 0
         amount: 1
-        slot: 6 #
+        slot: 6
         display_name: '&cStaff Disrespect/Impersonation'
         lore:
           - '&aTemporary Ban'
           - '&71 day'
         commands:
-            - '[player] tempban $arg1 1d Staff Disrespect/Impersonation'
-            - '[close]'
+          - '[player] tempban $arg1 1d Staff Disrespect/Impersonation'
+          - '[close]'
       advertising:
         material: COMPASS #material of item
         data: 0 #data for material
@@ -109,8 +110,8 @@ menus:
           - '&aTemporary Ban'
           - '&77 days'
         commands:
-            - '[player] tempban $arg1 7d Advertising'
-            - '[close]'
+          - '[player] tempban $arg1 7d Advertising'
+          - '[close]'
       minor:
         material: BED #material of item
         data: 0 #data for material
@@ -121,20 +122,20 @@ menus:
           - '&aTemporary Ban'
           - '&71 day'
         commands:
-            - '[player] tempban $arg1 1d Minor Offense'
-            - '[close]'
+          - '[player] tempban $arg1 1d Minor Offense'
+          - '[close]'
       autoclick: #these can really be named anything.
-        material: WOODEN_SWORD #material of item
+        material: WOOD_SWORD #material of item
         data: 0 #data for material
         amount: 1
-        slot: 9 #
+        slot: 9
         display_name: '&cNon-PVP Auto Clicker'
         lore:
           - '&aTemporary Ban'
           - '&71 day'
         commands:
-            - '[player] tempban $arg1 1d Auto Clicker'
-            - '[close]'
+          - '[player] tempban $arg1 1d Auto Clicker'
+          - '[close]'
       spam: #these can really be named anything.
         material: BOOK #material of item
         data: 0 #data for material
@@ -145,8 +146,8 @@ menus:
           - '&aTemporary Ban'
           - '&71 Hour'
         commands:
-            - '[player] tempban $arg1 1h Spam'
-            - '[close]'
+          - '[player] tempban $arg1 1h Spam'
+          - '[close]'
       rasism: #these can really be named anything.
         material: COAL_BLOCK #material of item
         data: 0 #data for material
@@ -157,8 +158,8 @@ menus:
           - '&aTemporary Ban'
           - '&71 day'
         commands:
-            - '[player] tempban $arg1 1d Minor Offense'
-            - '[close]'
+          - '[player] tempban $arg1 1d Minor Offense'
+          - '[close]'
       name: #these can really be named anything.
         material: LEATHER #material of item
         data: 0 #data for material
@@ -169,10 +170,10 @@ menus:
           - '&aTemporary Ban'
           - '&73 days'
         commands:
-            - '[player] tempban $arg1 3d Inappropriate Name/Skin'
-            - '[close]'
+          - '[player] tempban $arg1 3d Inappropriate Name/Skin'
+          - '[close]'
       raiding: #these can really be named anything.
-        material: COMMAND_BLOCK #material of item
+        material: COMMAND #material of item
         data: 0 #data for material
         amount: 1
         slot: 13 #
@@ -181,20 +182,20 @@ menus:
           - '&aTemporary Ban'
           - '&77 days'
         commands:
-            - '[player] tempban $arg1 7d Raiding'
-            - '[close]'
+          - '[player] tempban $arg1 7d Raiding'
+          - '[close]'
       1hour:
         material: COAL_ORE #material of item
         data: 0 #data for material
         amount: 1
-        slot: 19 #
+        slot: 18 #
         display_name: '&c1 Hour'
         lore:
           - '&aTemporary Ban'
           - '&71 Hour'
         commands:
-            - '[player] tempban $arg1 1h Other'
-            - '[close]'
+          - '[player] tempban $arg1 1h Other'
+          - '[close]'
       6hour:
         material: REDSTONE_ORE #material of item
         data: 0 #data for material
@@ -205,8 +206,8 @@ menus:
           - '&aTemporary Ban'
           - '&76 Hours'
         commands:
-            - '[player] tempban $arg1 6h Other'
-            - '[close]'
+          - '[player] tempban $arg1 6h Other'
+          - '[close]'
       oneday:
         material: LAPIS_ORE #material of item
         data: 0 #data for material
@@ -217,8 +218,8 @@ menus:
           - '&aTemporary Ban'
           - '&71 day'
         commands:
-            - '[player] tempban $arg1 1d Other'
-            - '[close]'
+          - '[player] tempban $arg1 1d Other'
+          - '[close]'
       oneweek:
         material: IRON_ORE #material of item
         data: 0 #data for material
@@ -229,8 +230,8 @@ menus:
           - '&aTemporary Ban'
           - '&71 Week'
         commands:
-            - '[player] tempban $arg1 7d Other'
-            - '[close]'
+          - '[player] tempban $arg1 7d Other'
+          - '[close]'
       twoweek:
         material: GOLD_ORE #material of item
         data: 0 #data for material
@@ -241,8 +242,8 @@ menus:
           - '&aTemporary Ban'
           - '&72 Week'
         commands:
-            - '[player] tempban $arg1 14d Other'
-            - '[close]'
+          - '[player] tempban $arg1 14d Other'
+          - '[close]'
       onemonth:
         material: EMERALD_ORE #material of item
         data: 0 #data for material
@@ -253,8 +254,8 @@ menus:
           - '&aTemporary Ban'
           - '&71 Month'
         commands:
-            - '[player] tempban $arg1 28d Other'
-            - '[close]'
+          - '[player] tempban $arg1 28d Other'
+          - '[close]'
       2month:
         material: DIAMOND_ORE #material of item
         data: 0 #data for material
@@ -265,8 +266,8 @@ menus:
           - '&aTemporary Ban'
           - '&72 Month'
         commands:
-            - '[player] tempban $arg1 56d Other'
-            - '[close]'
+          - '[player] tempban $arg1 56d Other'
+          - '[close]'
       sixmonth:
         material: DIAMOND_ORE #material of item
         data: 0 #data for material
@@ -277,8 +278,8 @@ menus:
           - '&aTemporary Ban'
           - '&76 Month'
         commands:
-            - '[player] tempban $arg1 180 Other'
-            - '[close]'
+          - '[player] tempban $arg1 180 Other'
+          - '[close]'
       perma:
         material: BEDROCK #material of item
         data: 0 #data for material
@@ -289,6 +290,6 @@ menus:
           - '&Perma Ban'
           - '&7Forever!'
         commands:
-            - '[player] ban $arg1'
-            - '[close]'
+          - '[player] ban $arg1'
+          - '[close]'
 ```
