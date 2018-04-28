@@ -5,6 +5,9 @@ Here are some example menus that can be used on your server.
 
 ## Punishment GUI
 **Usage:** /punish [player]
+
+![Punishment GUI](https://i.imgur.com/vjigkI1.png)
+
 ```
 menus:
   #test menu to show how it works
