@@ -1,6 +1,12 @@
 # Tags
 Tags can be placed in a command line to signify what GUICommands needs to do. It is important to know that only one tag can be placed per line, and it is best practice to have the tag at the beginning of the command line.
 
+1. [[console] and [player]](https://github.com/JohZant/GUICommands/wiki/GUICommands-Tags#console-and-player)
+2. [[close]](https://github.com/JohZant/GUICommands/wiki/GUICommands-Tags#close)
+3. [[message]](https://github.com/JohZant/GUICommands/wiki/GUICommands-Tags#message)
+4. [[refresh]](https://github.com/JohZant/GUICommands/wiki/GUICommands-Tags#refresh)
+
+
 ## [console] and [player]
 The `[console]` and `[player]` tags signify who the command is to be run by.
 ```
@@ -70,7 +76,7 @@ menus:
 ```
 ![[Message] Image](https://i.imgur.com/ixzEaug.png)
 
-# [refresh]
+## [refresh]
 The refresh tag will refresh the GUI items. This is useful for GUIs that use placeholders.
 
 ```
