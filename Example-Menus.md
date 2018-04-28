@@ -5,6 +5,7 @@ Here are some example menus that can be used on your server.
 
 ## Punishment GUI
 Similar to the Performium Network's Punish Menu.
+
 **Usage:** /punish [player]
 
 ![Punishment GUI](https://i.imgur.com/vjigkI1.png)
